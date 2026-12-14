@@ -1,0 +1,15 @@
+# Python environments and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter local state
+.ipynb_checkpoints/
+
+# Visual Studio local state and generated Analysis Services output
+.vs/
+*.suo
+*.user
+Datawarehouse/**/bin/
+Datawarehouse/**/obj/

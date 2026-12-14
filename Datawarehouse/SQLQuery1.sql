@@ -1,0 +1,24 @@
+SELECT
+    @@SERVERNAME AS ServerName,
+    SERVERPROPERTY('InstanceName') AS InstanceName,
+    SERVERPROPERTY('IsIntegratedSecurityOnly') AS WindowsAuthOnly;
+
+-- Create a login for the Analysis Services service 2022 account --
+USE master;
+GO
+
+CREATE LOGIN [NT SERVICE\MSOLAP$MSSQLSERVER22]
+FROM WINDOWS;
+GO
+
+
+USE flight_journey_db;
+GO
+
+CREATE USER [NT SERVICE\MSOLAP$MSSQLSERVER22]
+FOR LOGIN [NT SERVICE\MSOLAP$MSSQLSERVER22];
+GO
+
+ALTER ROLE db_datareader
+ADD MEMBER [NT SERVICE\MSOLAP$MSSQLSERVER22];
+GO

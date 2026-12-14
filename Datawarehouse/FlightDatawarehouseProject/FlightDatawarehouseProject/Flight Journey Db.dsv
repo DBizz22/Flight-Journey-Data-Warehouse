@@ -1,0 +1,657 @@
+﻿<DataSourceView xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="5c182c32-d393-4007-a46f-eab427b31a11" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Flight Journey Db</ID>
+  <Name>Flight Journey Db</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:CurrentLayout</Name>
+      <Value>_ALL_TABLES_</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:SchemaRestriction</Name>
+      <Value></Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:RetrieveRelationships</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:Layouts</Name>
+      <Value>
+        <Layouts xmlns="">
+          <Diagram>
+            <Name>_ALL_TABLES_</Name>
+            <DiagramLayout>
+              <dds>
+                <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="21" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-15236" scrolltop="-602" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="80" x="30321" y="16263" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="1" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+                  <font>
+                    <ddsxmlobjectstreamwrapper binary="01000000900180380100065461686f6d61" />
+                  </font>
+                  <mouseicon>
+                    <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+                  </mouseicon>
+                </diagram>
+                <layoutmanager>
+                  <ddsxmlobj />
+                </layoutmanager>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Airline" left="-5762" top="704" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="3000" height="2240" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000b80b0000c0080000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dbo_Dim_Airline" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Airport" left="11736" top="5698" logicalid="2" controlid="2" masterid="0" hint1="0" hint2="0" width="3000" height="2946" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000b80b0000820b0000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dbo_Dim_Airport" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Cabin" left="11736" top="11044" logicalid="3" controlid="3" masterid="0" hint1="0" hint2="0" width="3000" height="2240" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000b80b0000c0080000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dbo_Dim_Cabin" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Date" left="3319" top="15684" logicalid="4" controlid="4" masterid="0" hint1="0" hint2="0" width="3000" height="2240" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000b80b0000c0080000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dbo_Dim_Date" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Passenger" left="10820" top="0" logicalid="5" controlid="5" masterid="0" hint1="0" hint2="0" width="4198" height="3298" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e000066100000e20c0000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dbo_Dim_Passenger" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Plane" left="302" top="8547" logicalid="6" controlid="6" masterid="0" hint1="0" hint2="0" width="3000" height="1887" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000b80b00005f070000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dbo_Dim_Plane" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_PriceRange" left="8719" top="15684" logicalid="7" controlid="7" masterid="0" hint1="0" hint2="0" width="3000" height="2240" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000b80b0000c0080000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dbo_Dim_PriceRange" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Ticket" left="20" top="352" logicalid="8" controlid="8" masterid="0" hint1="0" hint2="0" width="3000" height="2946" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000b80b0000820b0000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dbo_Dim_Ticket" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Fact_Flight" left="5702" top="6991" logicalid="9" controlid="9" masterid="0" hint1="0" hint2="0" width="3634" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000e0000320e000088130000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dbo_Fact_Flight" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="-3062" top="875" logicalid="10" controlid="10" masterid="0" hint1="0" hint2="0" width="3382" height="799" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_F_Airline]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="1" destid="8" sourceattachpoint="11" destattachpoint="12" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="-2762" y="1274" />
+                    <point x="-1388" y="1274" />
+                    <point x="-1388" y="1275" />
+                    <point x="20" y="1275" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="4970" top="11691" logicalid="11" controlid="11" masterid="0" hint1="0" hint2="0" width="2849" height="4493" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_F_DepDate]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="4" destid="9" sourceattachpoint="6" destattachpoint="7" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="5369" y="15684" />
+                    <point x="5369" y="13838" />
+                    <point x="7519" y="13838" />
+                    <point x="7519" y="11991" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="9036" top="7322" logicalid="12" controlid="12" masterid="0" hint1="0" hint2="0" width="3000" height="1919" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_F_LdAirport]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="2" destid="9" sourceattachpoint="16" destattachpoint="21" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="11736" y="7721" />
+                    <point x="10536" y="7721" />
+                    <point x="10536" y="8941" />
+                    <point x="9336" y="8941" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="3002" top="9091" logicalid="13" controlid="13" masterid="0" hint1="0" hint2="0" width="3000" height="799" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_F_Plane]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="6" destid="9" sourceattachpoint="13" destattachpoint="22" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="3302" y="9490" />
+                    <point x="4502" y="9490" />
+                    <point x="4502" y="9491" />
+                    <point x="5702" y="9491" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="7769" top="2799" logicalid="14" controlid="14" masterid="0" hint1="0" hint2="0" width="5550" height="4492" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_F_Passenger]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="5" destid="9" sourceattachpoint="7" destattachpoint="8" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="12919" y="3298" />
+                    <point x="12919" y="5144" />
+                    <point x="8069" y="5144" />
+                    <point x="8069" y="6991" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="1121" top="2799" logicalid="15" controlid="15" masterid="0" hint1="0" hint2="0" width="5598" height="4492" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_F_Ticket]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="8" destid="9" sourceattachpoint="5" destattachpoint="2" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="1520" y="3298" />
+                    <point x="1520" y="5144" />
+                    <point x="6419" y="5144" />
+                    <point x="6419" y="6991" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="9036" top="7872" logicalid="16" controlid="16" masterid="0" hint1="0" hint2="0" width="3000" height="1919" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_F_TrAirport]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="2" destid="9" sourceattachpoint="18" destattachpoint="23" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="11736" y="8271" />
+                    <point x="10536" y="8271" />
+                    <point x="10536" y="9491" />
+                    <point x="9336" y="9491" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="9036" top="6222" logicalid="17" controlid="17" masterid="0" hint1="0" hint2="0" width="3000" height="2469" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_F_DepAirport]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="2" destid="9" sourceattachpoint="12" destattachpoint="19" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="11736" y="6621" />
+                    <point x="10536" y="6621" />
+                    <point x="10536" y="8391" />
+                    <point x="9336" y="8391" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="3320" top="11691" logicalid="18" controlid="18" masterid="0" hint1="0" hint2="0" width="2849" height="4493" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_F_ArrDate]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="4" destid="9" sourceattachpoint="0" destattachpoint="1" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="3719" y="15684" />
+                    <point x="3719" y="13838" />
+                    <point x="5869" y="13838" />
+                    <point x="5869" y="11991" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="9036" top="9741" logicalid="19" controlid="19" masterid="0" hint1="0" hint2="0" width="3000" height="2823" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_F_Cabin]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="3" destid="9" sourceattachpoint="12" destattachpoint="25" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="11736" y="12164" />
+                    <point x="10536" y="12164" />
+                    <point x="10536" y="10041" />
+                    <point x="9336" y="10041" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="8869" top="11691" logicalid="20" controlid="20" masterid="0" hint1="0" hint2="0" width="1750" height="4493" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_F_PriceRange]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="7" destid="9" sourceattachpoint="4" destattachpoint="13" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="10219" y="15684" />
+                    <point x="10219" y="13838" />
+                    <point x="9169" y="13838" />
+                    <point x="9169" y="11991" />
+                  </connector>
+                </ddscontrol>
+              </dds>
+</DiagramLayout>
+            <ShowRelationshipNames>False</ShowRelationshipNames>
+            <UseDiagramDefaultLayout>True</UseDiagramDefaultLayout>
+            <DiagramViewPortLeft>-15236</DiagramViewPortLeft>
+            <DiagramViewPortTop>-602</DiagramViewPortTop>
+            <DiagramBoundingLeft>0</DiagramBoundingLeft>
+            <DiagramBoundingTop>0</DiagramBoundingTop>
+            <DiagramZoom>80</DiagramZoom>
+          </Diagram>
+        </Layouts>
+      </Value>
+    </Annotation>
+  </Annotations>
+  <DataSourceID>Flight Journey Db</DataSourceID>
+  <Schema>
+    <xs:schema id="Flight_x0020_Journey_x0020_Db" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop">
+      <xs:element name="Flight_x0020_Journey_x0020_Db" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:design-time-name="488dd2da-9299-4bff-9526-70584ad6461c">
+        <xs:complexType>
+          <xs:choice minOccurs="0" maxOccurs="unbounded">
+            <xs:element name="dbo_Dim_Airline" msprop:design-time-name="91df467e-1650-4fb2-8c3b-8244427c0bfe" msprop:FriendlyName="Dim_Airline" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:DbTableName="Dim_Airline">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="AirlinesID" msprop:FriendlyName="AirlinesID" msprop:DbColumnName="AirlinesID" msprop:design-time-name="28efebac-b2f6-4e75-aec8-57a094b7a9a2" type="xs:int" />
+                  <xs:element name="airlines" msprop:FriendlyName="airlines" msprop:DbColumnName="airlines" msprop:design-time-name="58c3305b-0c3c-47a6-a44e-daf406eeaa81" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="airlinesCode" msprop:FriendlyName="airlinesCode" msprop:DbColumnName="airlinesCode" msprop:design-time-name="dca80d9e-144f-4b9c-93c6-6db5f88e76e2" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="planeNumber" msprop:FriendlyName="planeNumber" msprop:DbColumnName="planeNumber" msprop:design-time-name="5a129dd2-52ec-456f-8a71-7a6cb091355e" type="xs:double" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Dim_Airport" msprop:design-time-name="fce97a72-92bb-4090-9603-ec6a3c36f5b3" msprop:FriendlyName="Dim_Airport" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:DbTableName="Dim_Airport">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="AirportID" msprop:FriendlyName="AirportID" msprop:DbColumnName="AirportID" msprop:design-time-name="de684449-b954-484f-a7a4-343faf16cc5b" type="xs:int" />
+                  <xs:element name="ariport" msprop:FriendlyName="ariport" msprop:DbColumnName="ariport" msprop:design-time-name="d289a993-e2e8-492f-a6ee-8c09df489f28" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="airportCode" msprop:FriendlyName="airportCode" msprop:DbColumnName="airportCode" msprop:design-time-name="3608c583-5836-4924-bf8e-f1c65089f8a6" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Ariport_X" msprop:FriendlyName="Ariport_X" msprop:DbColumnName="Ariport_X" msprop:design-time-name="612dee35-1bb1-408a-b0cf-921ca35835da" type="xs:double" minOccurs="0" />
+                  <xs:element name="Ariport_y" msprop:FriendlyName="Ariport_y" msprop:DbColumnName="Ariport_y" msprop:design-time-name="26e47178-0df0-4de4-9bdd-b978620f74d7" type="xs:double" minOccurs="0" />
+                  <xs:element name="city" msprop:FriendlyName="city" msprop:DbColumnName="city" msprop:design-time-name="5a5ff176-a02a-4b77-baab-85851a7fa295" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Dim_Cabin" msprop:design-time-name="eb3b97f0-1abb-46ad-b872-d926d6e08371" msprop:FriendlyName="Dim_Cabin" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:DbTableName="Dim_Cabin">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="CabinID" msprop:FriendlyName="CabinID" msprop:DbColumnName="CabinID" msprop:design-time-name="f3ed0243-74c4-4033-9101-18511c63e8bb" type="xs:int" />
+                  <xs:element name="CabinClass" msprop:FriendlyName="CabinClass" msprop:DbColumnName="CabinClass" msprop:design-time-name="066900af-e9bd-4288-8abd-1b31b993e8c1" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="SeatRow" msprop:FriendlyName="SeatRow" msprop:DbColumnName="SeatRow" msprop:design-time-name="76411e8f-756e-4b65-830a-caf04a426c58" type="xs:double" minOccurs="0" />
+                  <xs:element name="SeatLine" msprop:FriendlyName="SeatLine" msprop:DbColumnName="SeatLine" msprop:design-time-name="ff9463cf-94ff-4dc8-96b8-82ff19c168ca" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Dim_Date" msprop:design-time-name="ca846b91-d8e7-4ab1-8d72-bb20761ba5dc" msprop:FriendlyName="Dim_Date" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:DbTableName="Dim_Date">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="DateRangeID" msprop:FriendlyName="DateRangeID" msprop:DbColumnName="DateRangeID" msprop:design-time-name="9b567d53-e453-43a6-83c6-bda29e24429e" type="xs:int" />
+                  <xs:element name="Date" msprop:FriendlyName="Date" msprop:DbColumnName="Date" msprop:design-time-name="9c5f4b13-e9ed-4c75-9fb3-fba7702533b9" type="xs:dateTime" minOccurs="0" />
+                  <xs:element name="Year" msprop:FriendlyName="Year" msprop:DbColumnName="Year" msprop:design-time-name="37fb0aa5-ed2d-4fa1-9aa5-be2c81e67c0d" type="xs:double" minOccurs="0" />
+                  <xs:element name="Month" msprop:FriendlyName="Month" msprop:DbColumnName="Month" msprop:design-time-name="d0448d84-5a8c-445a-b772-383ee5b17a30" type="xs:double" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Dim_Passenger" msprop:design-time-name="50ae1b22-f26a-47f5-9af2-f1008d1749c3" msprop:FriendlyName="Dim_Passenger" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:DbTableName="Dim_Passenger">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="PassengerID" msprop:FriendlyName="PassengerID" msprop:DbColumnName="PassengerID" msprop:design-time-name="0699d1b6-548b-4a12-889c-102f1c81d684" type="xs:int" />
+                  <xs:element name="PassengerGender" msprop:FriendlyName="PassengerGender" msprop:DbColumnName="PassengerGender" msprop:design-time-name="71a284ad-88ab-4c7b-b119-d7a095aaf447" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="PassengerAge" msprop:FriendlyName="PassengerAge" msprop:DbColumnName="PassengerAge" msprop:design-time-name="d310ac11-1ede-426b-b69a-d5dbefd43bba" type="xs:double" minOccurs="0" />
+                  <xs:element name="PassengerWorkplace" msprop:FriendlyName="PassengerWorkplace" msprop:DbColumnName="PassengerWorkplace" msprop:design-time-name="8b61832c-6e04-422f-8087-d8b6af93a527" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="FFP_TIER_x0020__xFF08_会员卡级别_xFF09_" msprop:FriendlyName="FFP_TIER （会员卡级别）" msprop:DbColumnName="FFP_TIER （会员卡级别）" msprop:design-time-name="2a89df6f-7dc4-41d6-a35e-19cf3545fca8" type="xs:double" minOccurs="0" />
+                  <xs:element name="FLIGHT_COUNT" msprop:FriendlyName="FLIGHT_COUNT" msprop:DbColumnName="FLIGHT_COUNT" msprop:design-time-name="df811cb9-fff6-41fe-9e46-8ce4e5f34ff6" type="xs:double" minOccurs="0" />
+                  <xs:element name="PassengerName" msprop:FriendlyName="PassengerName" msprop:DbColumnName="PassengerName" msprop:design-time-name="bfdbbdf7-4193-45fd-99ad-6baef80347fc" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Dim_Plane" msprop:design-time-name="015774cb-5389-4f7b-bef1-9a682544afc6" msprop:FriendlyName="Dim_Plane" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:DbTableName="Dim_Plane">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="PlaneID" msprop:FriendlyName="PlaneID" msprop:DbColumnName="PlaneID" msprop:design-time-name="c27fbd68-17c6-4b22-b03d-7dd3c884f031" type="xs:int" />
+                  <xs:element name="planeModel" msprop:FriendlyName="planeModel" msprop:DbColumnName="planeModel" msprop:design-time-name="c169009b-bfc6-404f-9e64-55609707f2ee" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="SeatNum" msprop:FriendlyName="SeatNum" msprop:DbColumnName="SeatNum" msprop:design-time-name="5e95de14-ea23-487e-8d03-8ecc3e49baaa" type="xs:double" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Dim_PriceRange" msprop:design-time-name="0f21f66d-f64b-4092-864b-19d58b122e9e" msprop:FriendlyName="Dim_PriceRange" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:DbTableName="Dim_PriceRange">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="PriceRangeID" msprop:FriendlyName="PriceRangeID" msprop:DbColumnName="PriceRangeID" msprop:design-time-name="f5149f14-c259-42e8-898f-ac8d995b0e1b" type="xs:int" />
+                  <xs:element name="MinNum" msprop:FriendlyName="MinNum" msprop:DbColumnName="MinNum" msprop:design-time-name="61031c85-9886-4c69-b303-0587232d4c4c" type="xs:double" minOccurs="0" />
+                  <xs:element name="MaxNum" msprop:FriendlyName="MaxNum" msprop:DbColumnName="MaxNum" msprop:design-time-name="2cb0efbc-971f-4d49-81a4-694c713aac61" type="xs:double" minOccurs="0" />
+                  <xs:element name="PriceGrade" msprop:FriendlyName="PriceGrade" msprop:DbColumnName="PriceGrade" msprop:design-time-name="df2f21c3-8a03-4a7e-ad35-8920f08275cc" type="xs:double" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Dim_Ticket" msprop:design-time-name="244f35e6-216d-44e8-bcc5-2711563829e8" msprop:FriendlyName="Dim_Ticket" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:DbTableName="Dim_Ticket">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="TicketID" msprop:FriendlyName="TicketID" msprop:DbColumnName="TicketID" msprop:design-time-name="b966a50b-4380-48b2-9c0a-e0b7b127017b" type="xs:int" />
+                  <xs:element name="departureTime" msprop:FriendlyName="departureTime" msprop:DbColumnName="departureTime" msprop:design-time-name="0da3c2f7-5087-4eab-bf61-122dc38a0053" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="delayTime" msprop:FriendlyName="delayTime" msprop:DbColumnName="delayTime" msprop:design-time-name="b5580155-4e29-4a1e-9aaa-59ffca0c6cd9" type="xs:double" minOccurs="0" />
+                  <xs:element name="arrivalTime" msprop:FriendlyName="arrivalTime" msprop:DbColumnName="arrivalTime" msprop:design-time-name="c1be14ef-7fbf-4d73-bb73-e3ac97ee8460" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="FlightNo" msprop:FriendlyName="FlightNo" msprop:DbColumnName="FlightNo" msprop:design-time-name="3fd7904c-1c77-4fc1-b346-b49bee972209" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="AirlineID" msprop:FriendlyName="AirlineID" msprop:DbColumnName="AirlineID" msprop:design-time-name="49246f5f-8772-4c85-a7f7-ffdff00fb295" type="xs:int" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Fact_Flight" msprop:design-time-name="a1f2c271-6e56-4eaf-9cb4-6f6eb5e04573" msprop:FriendlyName="Fact_Flight" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:DbTableName="Fact_Flight">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="PriceRangeID" msprop:FriendlyName="PriceRangeID" msprop:DbColumnName="PriceRangeID" msprop:design-time-name="eaffb0bc-000e-4b63-ab5b-7c0661f69229" type="xs:int" />
+                  <xs:element name="Departure_airportID" msprop:FriendlyName="Departure_airportID" msprop:DbColumnName="Departure_airportID" msprop:design-time-name="f6d9ed1d-935c-4255-92ab-a3f2ba0be79d" type="xs:int" />
+                  <xs:element name="Transit_airportID" msprop:FriendlyName="Transit_airportID" msprop:DbColumnName="Transit_airportID" msprop:design-time-name="7c644297-6194-4ac5-a3f5-9d418b091cb1" type="xs:int" minOccurs="0" />
+                  <xs:element name="Landing_airportID" msprop:FriendlyName="Landing_airportID" msprop:DbColumnName="Landing_airportID" msprop:design-time-name="3db55c7b-fb53-46f8-8283-62e68a53fab9" type="xs:int" />
+                  <xs:element name="DepartureDateID" msprop:FriendlyName="DepartureDateID" msprop:DbColumnName="DepartureDateID" msprop:design-time-name="864a3adb-0ef6-494b-a9a7-a4398141892d" type="xs:int" />
+                  <xs:element name="ArrivalDateID" msprop:FriendlyName="ArrivalDateID" msprop:DbColumnName="ArrivalDateID" msprop:design-time-name="196ee5fd-df48-4b81-8315-523f19b471d6" type="xs:int" />
+                  <xs:element name="PassengerID" msprop:FriendlyName="PassengerID" msprop:DbColumnName="PassengerID" msprop:design-time-name="7731e52c-882a-4416-9257-92faa76536ef" type="xs:int" />
+                  <xs:element name="TicketID" msprop:FriendlyName="TicketID" msprop:DbColumnName="TicketID" msprop:design-time-name="047e219b-ef5b-4251-9b45-662b7ada44d9" type="xs:int" />
+                  <xs:element name="PlaneID" msprop:FriendlyName="PlaneID" msprop:DbColumnName="PlaneID" msprop:design-time-name="daea7c8b-d5a4-486c-af18-b81ef3522fbd" type="xs:int" />
+                  <xs:element name="CabinID" msprop:FriendlyName="CabinID" msprop:DbColumnName="CabinID" msprop:design-time-name="bbf858cd-52f9-4ffc-8590-38548ecceb33" type="xs:int" />
+                  <xs:element name="mileage" msprop:FriendlyName="mileage" msprop:DbColumnName="mileage" msprop:design-time-name="a5666450-7e8a-4679-878f-f16fb94522cf" type="xs:double" minOccurs="0" />
+                  <xs:element name="Price" msprop:FriendlyName="Price" msprop:DbColumnName="Price" msprop:design-time-name="545f3ed8-707a-4e37-bbe1-e11d0e50a16a" type="xs:double" minOccurs="0" />
+                  <xs:element name="Rate" msprop:FriendlyName="Rate" msprop:DbColumnName="Rate" msprop:design-time-name="6417836a-536a-4c30-9e34-4237bd59851e" type="xs:double" minOccurs="0" />
+                  <xs:element name="ian" msprop:FriendlyName="ian" msprop:DbColumnName="ian" msprop:design-time-name="8bce88cc-2028-4319-b3e6-d1eb710238ff" type="xs:int" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:choice>
+        </xs:complexType>
+        <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Dim_Airline" />
+          <xs:field xpath="AirlinesID" />
+        </xs:unique>
+        <xs:unique name="dbo_Dim_Airport_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Dim_Airport" />
+          <xs:field xpath="AirportID" />
+        </xs:unique>
+        <xs:unique name="dbo_Dim_Cabin_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Dim_Cabin" />
+          <xs:field xpath="CabinID" />
+        </xs:unique>
+        <xs:unique name="dbo_Dim_Date_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Dim_Date" />
+          <xs:field xpath="DateRangeID" />
+        </xs:unique>
+        <xs:unique name="dbo_Dim_Passenger_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Dim_Passenger" />
+          <xs:field xpath="PassengerID" />
+        </xs:unique>
+        <xs:unique name="dbo_Dim_Plane_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Dim_Plane" />
+          <xs:field xpath="PlaneID" />
+        </xs:unique>
+        <xs:unique name="dbo_Dim_PriceRange_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Dim_PriceRange" />
+          <xs:field xpath="PriceRangeID" />
+        </xs:unique>
+        <xs:unique name="dbo_Dim_Ticket_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Dim_Ticket" />
+          <xs:field xpath="TicketID" />
+        </xs:unique>
+        <xs:unique name="dbo_Fact_Flight_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Fact_Flight" />
+          <xs:field xpath="ian" />
+        </xs:unique>
+        <xs:keyref name="FK_F_PriceRange" refer="dbo_Dim_PriceRange_Constraint1">
+          <xs:selector xpath=".//dbo_Fact_Flight" />
+          <xs:field xpath="PriceRangeID" />
+        </xs:keyref>
+        <xs:keyref name="FK_F_Cabin" refer="dbo_Dim_Cabin_Constraint1">
+          <xs:selector xpath=".//dbo_Fact_Flight" />
+          <xs:field xpath="CabinID" />
+        </xs:keyref>
+        <xs:keyref name="FK_F_ArrDate" refer="dbo_Dim_Date_Constraint1">
+          <xs:selector xpath=".//dbo_Fact_Flight" />
+          <xs:field xpath="ArrivalDateID" />
+        </xs:keyref>
+        <xs:keyref name="FK_F_DepAirport" refer="dbo_Dim_Airport_Constraint1">
+          <xs:selector xpath=".//dbo_Fact_Flight" />
+          <xs:field xpath="Departure_airportID" />
+        </xs:keyref>
+        <xs:keyref name="FK_F_TrAirport" refer="dbo_Dim_Airport_Constraint1">
+          <xs:selector xpath=".//dbo_Fact_Flight" />
+          <xs:field xpath="Transit_airportID" />
+        </xs:keyref>
+        <xs:keyref name="FK_F_Ticket" refer="dbo_Dim_Ticket_Constraint1">
+          <xs:selector xpath=".//dbo_Fact_Flight" />
+          <xs:field xpath="TicketID" />
+        </xs:keyref>
+        <xs:keyref name="FK_F_Passenger" refer="dbo_Dim_Passenger_Constraint1">
+          <xs:selector xpath=".//dbo_Fact_Flight" />
+          <xs:field xpath="PassengerID" />
+        </xs:keyref>
+        <xs:keyref name="FK_F_Plane" refer="dbo_Dim_Plane_Constraint1">
+          <xs:selector xpath=".//dbo_Fact_Flight" />
+          <xs:field xpath="PlaneID" />
+        </xs:keyref>
+        <xs:keyref name="FK_F_LdAirport" refer="dbo_Dim_Airport_Constraint1">
+          <xs:selector xpath=".//dbo_Fact_Flight" />
+          <xs:field xpath="Landing_airportID" />
+        </xs:keyref>
+        <xs:keyref name="FK_F_DepDate" refer="dbo_Dim_Date_Constraint1">
+          <xs:selector xpath=".//dbo_Fact_Flight" />
+          <xs:field xpath="DepartureDateID" />
+        </xs:keyref>
+        <xs:keyref name="FK_F_Airline" refer="Constraint1">
+          <xs:selector xpath=".//dbo_Dim_Ticket" />
+          <xs:field xpath="AirlineID" />
+        </xs:keyref>
+      </xs:element>
+    </xs:schema>
+    <Flight_x0020_Journey_x0020_Db xmlns="" />
+  </Schema>
+</DataSourceView>
