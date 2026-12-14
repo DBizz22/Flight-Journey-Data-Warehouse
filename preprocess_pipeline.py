@@ -368,8 +368,8 @@ def run_pipeline() -> Tuple[pd.DataFrame, pd.DataFrame, Dict[str, pd.DataFrame]]
         (
             "airlines_used_by_fact",
             int(used_ticket_airlines),
-            "source-derived carrier codes (7 in ticket dimension)",
-            int(used_ticket_airlines) > 0,
+            10,
+            int(used_ticket_airlines) >= 10,
         ),
     ]
     validation = pd.concat(
