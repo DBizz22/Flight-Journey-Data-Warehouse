@@ -52,12 +52,19 @@ SELECT {[Measures].[Fact Flight Count], [Measures].[Price]} ON COLUMNS,
        NON EMPTY DRILLDOWNLEVEL([Departure Airport].[City-Airport].[City].MEMBERS) ON ROWS
 FROM [Flight Journey Db];
 
--- 1.3 Drill down only the first airline into its flight numbers
-SELECT {[Measures].[Fact Flight Count], [Measures].[Mileage]} ON COLUMNS,
-       NON EMPTY DRILLDOWNMEMBER({[Dim Ticket].[Airline-Flight].[Airlines].MEMBERS},
-                                 {[Dim Ticket].[Airline-Flight].[Airlines].MEMBERS.ITEM(0)}) ON ROWS
-FROM [Flight Journey Db];
+-- 1.3 Drill Down all airlines into their flight numbers
+SELECT
+    {
+        [Measures].[Fact Flight Count],
+        [Measures].[Mileage]
+    } ON COLUMNS,
 
+    NON EMPTY
+    DRILLDOWNLEVEL(
+        [Dim Ticket].[Airline-Flight].[Airlines].MEMBERS
+    ) ON ROWS
+
+FROM [Flight Journey Db];
 
 /* ###################### 2. ROLL UP ###################### */
 
@@ -108,21 +115,71 @@ WHERE (TOPCOUNT([Departure Airport].[Ariport].[Ariport].MEMBERS, 1,
 /* ###################### 4. DICE (sub-cube on several dimensions) ###################### */
 
 -- 4.1 Top-3 departure cities x months 1-3, by airline
-SELECT {[Measures].[Fact Flight Count], [Measures].[Price]} ON COLUMNS,
-       NON EMPTY [Dim Ticket].[Airline-Flight].[Airlines].MEMBERS ON ROWS
-FROM (SELECT (TOPCOUNT([Departure Airport].[City-Airport].[City].MEMBERS, 3,
-                       [Measures].[Fact Flight Count])) ON 0,
-             ({[Departure Date].[Month].&[1], [Departure Date].[Month].&[2],
-               [Departure Date].[Month].&[3]}) ON 1
-      FROM [Flight Journey Db]);
+SELECT
+    {
+        [Measures].[Fact Flight Count],
+        [Measures].[Price]
+    } ON COLUMNS,
 
--- 4.2 Two cabin classes, landing cities with average ticket price above 1500
-SELECT {[Measures].[Fact Flight Count], [Measures].[Price]} ON COLUMNS,
-       FILTER(NON EMPTY [Landing Airport].[City-Airport].[City].MEMBERS,
-              [Measures].[Price] / [Measures].[Fact Flight Count] > 1500) ON ROWS
-FROM (SELECT ({[Dim Cabin].[Cabin Class].&[C],
-                [Dim Cabin].[Cabin Class].&[F]}) ON 0
-      FROM [Flight Journey Db]);
+    NON EMPTY
+    (
+        [Departure Airport].[City-Airport].[City].MEMBERS
+        *
+        [Dim Ticket].[Airline-Flight].[Airlines].MEMBERS
+    ) ON ROWS
+
+FROM
+(
+    SELECT
+        TOPCOUNT(
+            [Departure Airport].[City-Airport].[City].MEMBERS,
+            3,
+            [Measures].[Fact Flight Count]
+        ) ON 0
+
+    FROM
+    (
+        SELECT
+        {
+            [Departure Date].[Month].&[1],
+            [Departure Date].[Month].&[2],
+            [Departure Date].[Month].&[3]
+        } ON 0
+
+        FROM [Flight Journey Db]
+    )
+);
+
+-- 4.2 Landing cities with average ticket price above 1500
+-- for Business and First Class
+
+SELECT
+    {
+        [Measures].[Fact Flight Count],
+        [Measures].[Price]
+    } ON COLUMNS,
+
+    FILTER(
+        [Landing Airport].[City-Airport].[City].MEMBERS,
+
+        [Measures].[Fact Flight Count] > 0
+        AND
+        (
+            [Measures].[Price] /
+            [Measures].[Fact Flight Count]
+        ) > 1500
+    ) ON ROWS
+
+FROM
+(
+    SELECT
+    {
+        [Dim Cabin].[Cabin Class].&[C],
+        [Dim Cabin].[Cabin Class].&[F]
+    } ON 0
+
+    FROM [Flight Journey Db]
+);
 
 -- 4.3 Spring Festival week x top-3 airlines x top-3 landing cities, by passenger
 SELECT {[Measures].[Fact Flight Count], [Measures].[Price]} ON COLUMNS,
@@ -178,40 +235,94 @@ SELECT {[Measures].[Revenue Rank], [Measures].[Price]} ON COLUMNS,
 FROM [Flight Journey Db];
 
 -- 6.3 Rank each month against the other months by flights
-WITH MEMBER [Measures].[Month Rank] AS
-     RANK([Departure Date].[Calendar].CurrentMember,
-          ORDER([Departure Date].[Calendar].[Month].MEMBERS,
-                [Measures].[Fact Flight Count], BDESC))
-SELECT {[Measures].[Fact Flight Count], [Measures].[Month Rank]} ON COLUMNS,
-       NON EMPTY [Departure Date].[Calendar].[Month].MEMBERS ON ROWS
+WITH
+SET [Active Months] AS
+    NONEMPTY(
+        [Departure Date].[Calendar].[Month].MEMBERS,
+        [Measures].[Fact Flight Count]
+    )
+
+SET [Ordered Months] AS
+    ORDER(
+        [Active Months],
+        [Measures].[Fact Flight Count],
+        BDESC
+    )
+
+MEMBER [Measures].[Month Rank] AS
+    RANK(
+        [Departure Date].[Calendar].CurrentMember,
+        [Ordered Months]
+    )
+
+SELECT
+    {
+        [Measures].[Fact Flight Count],
+        [Measures].[Month Rank]
+    } ON COLUMNS,
+    [Active Months] ON ROWS
 FROM [Flight Journey Db];
 
 
 /* ###################### 7. MOVING AVERAGE ###################### */
 
 -- 7.1 3-month moving average of revenue
-WITH MEMBER [Measures].[Price 3M Avg] AS
-     AVG(LASTPERIODS(3, [Departure Date].[Calendar].CurrentMember), [Measures].[Price]),
+WITH
+MEMBER [Measures].[Price 3M Avg] AS
+     AVG(
+         LASTPERIODS(3, [Departure Date].[Calendar].CurrentMember),
+         [Measures].[Price]
+     ),
      FORMAT_STRING = "#,##0.00"
-SELECT {[Measures].[Price], [Measures].[Price 3M Avg]} ON COLUMNS,
-       NON EMPTY [Departure Date].[Calendar].[Month].MEMBERS ON ROWS
+
+SELECT
+    {[Measures].[Price], [Measures].[Price 3M Avg]} ON COLUMNS,
+
+    NONEMPTY(
+        [Departure Date].[Calendar].[Month].MEMBERS,
+        [Measures].[Price]
+    ) ON ROWS
+
 FROM [Flight Journey Db];
 
 -- 7.2 7-day moving average of flights
 WITH MEMBER [Measures].[Flights 7D Avg] AS
-     AVG(LASTPERIODS(7, [Departure Date].[Date].CurrentMember), [Measures].[Fact Flight Count]),
-     FORMAT_STRING = "#,##0.00"
-SELECT {[Measures].[Fact Flight Count], [Measures].[Flights 7D Avg]} ON COLUMNS,
-       NON EMPTY [Departure Date].[Date].[Date].MEMBERS ON ROWS
+    AVG(
+        LASTPERIODS(7, [Departure Date].[Date].CurrentMember),
+        CoalesceEmpty([Measures].[Fact Flight Count], 0)
+    ),
+    FORMAT_STRING = "#,##0.00"
+
+SELECT
+    {[Measures].[Fact Flight Count], [Measures].[Flights 7D Avg]} ON COLUMNS,
+    {
+        [Departure Date].[Date].&[2021-01-07T00:00:00] :
+        [Departure Date].[Date].&[2021-06-30T00:00:00]
+    } ON ROWS
 FROM [Flight Journey Db];
+
 
 -- 7.3 3-month moving average of mileage per cabin class
 WITH MEMBER [Measures].[Mileage 3M Avg] AS
-     AVG(LASTPERIODS(3, [Departure Date].[Calendar].CurrentMember), [Measures].[Mileage]),
-     FORMAT_STRING = "#,##0"
-SELECT NON EMPTY [Departure Date].[Calendar].[Month].MEMBERS ON COLUMNS,
-       NON EMPTY [Dim Cabin].[Cabin Class].[Cabin Class].MEMBERS *
-                 {[Measures].[Mileage], [Measures].[Mileage 3M Avg]} ON ROWS
+    AVG(
+        LASTPERIODS(3, [Departure Date].[Calendar].CurrentMember),
+        CoalesceEmpty([Measures].[Mileage], 0)
+    ),
+    FORMAT_STRING = "#,##0"
+
+SELECT
+    {
+        [Departure Date].[Calendar].[Month].&[1],
+        [Departure Date].[Calendar].[Month].&[2],
+        [Departure Date].[Calendar].[Month].&[3],
+        [Departure Date].[Calendar].[Month].&[4],
+        [Departure Date].[Calendar].[Month].&[5],
+        [Departure Date].[Calendar].[Month].&[6]
+    } ON COLUMNS,
+    NON EMPTY
+    [Dim Cabin].[Cabin Class].[Cabin Class].MEMBERS
+    *
+    {[Measures].[Mileage], [Measures].[Mileage 3M Avg]} ON ROWS
 FROM [Flight Journey Db];
 
 
@@ -232,22 +343,22 @@ SELECT {[Measures].[Take-offs], [Measures].[Landings], [Measures].[Take-offs + L
 FROM [Flight Journey Db];
 
 
-/* ###################### 9. STOPOVER ANALYSIS ###################### */
+/* ###################### 8. STOPOVER ANALYSIS ###################### */
 -- Non-stop rows = Unknown member of [Transit Airport]
 
--- 9.1 Non-stop vs each transit airport
+-- 8.1 Non-stop vs each transit airport
 SELECT {[Measures].[Fact Flight Count], [Measures].[Price], [Measures].[Mileage]} ON COLUMNS,
        NON EMPTY [Transit Airport].[Ariport].[Ariport].MEMBERS ON ROWS
 FROM [Flight Journey Db];
 
--- 9.2 Top 10 transit airports
+-- 8.2 Top 10 transit airports
 SELECT {[Measures].[Fact Flight Count], [Measures].[Price]} ON COLUMNS,
        TOPCOUNT(EXCEPT([Transit Airport].[Ariport].[Ariport].MEMBERS,
                        {[Transit Airport].[Ariport].UNKNOWNMEMBER}),
                 10, [Measures].[Fact Flight Count]) ON ROWS
 FROM [Flight Journey Db];
 
--- 9.3 Stopover rate by departure city
+-- 8.3 Stopover rate by departure city
 WITH MEMBER [Measures].[Stopover Flights] AS
      SUM(EXCEPT([Transit Airport].[Ariport].[Ariport].MEMBERS,
                 {[Transit Airport].[Ariport].UNKNOWNMEMBER}),
@@ -260,8 +371,8 @@ SELECT {[Measures].[Fact Flight Count], [Measures].[Stopover Flights], [Measures
        NON EMPTY [Departure Airport].[City-Airport].[City].MEMBERS ON ROWS
 FROM [Flight Journey Db];
 
--- 9.4 Stopover vs non-stop: per-flight averages
--- Rate is stored as a fraction (0.29-1.00); SUM(Rate) / flight count is its
+-- 8.4 Stopover vs non-stop: per-flight averages
+-- Rate is stored as a fraction (0.28-1.00); SUM(Rate) / flight count is its
 -- unweighted average per fact row, displayed as a percentage.
 WITH MEMBER [Measures].[Avg Price] AS
      IIF([Measures].[Fact Flight Count] = 0, NULL,
@@ -284,7 +395,7 @@ SELECT {[Measures].[Fact Flight Count], [Measures].[Avg Price], [Measures].[Avg 
        {[Transit Airport].[Ariport].[Non-stop], [Transit Airport].[Ariport].[With stopover]} ON ROWS
 FROM [Flight Journey Db];
 
--- 9.5 Routes (departure -> landing) that use a stopover, with the transit airport
+-- 8.5 Routes (departure -> landing) that use a stopover, with the transit airport
 SELECT {[Measures].[Fact Flight Count]} ON COLUMNS,
        NON EMPTY
        [Departure Airport].[Ariport].[Ariport].MEMBERS *
@@ -293,7 +404,7 @@ SELECT {[Measures].[Fact Flight Count]} ON COLUMNS,
               {[Transit Airport].[Ariport].UNKNOWNMEMBER}) ON ROWS
 FROM [Flight Journey Db];
 
--- 9.6 Stopover flights by cabin class and month
+-- 8.6 Stopover flights by cabin class and month
 WITH MEMBER [Measures].[Stopover Flights] AS
      SUM(EXCEPT([Transit Airport].[Ariport].[Ariport].MEMBERS,
                 {[Transit Airport].[Ariport].UNKNOWNMEMBER}),
@@ -304,7 +415,7 @@ WITH MEMBER [Measures].[Stopover Flights] AS
         NON EMPTY [Dim Cabin].[Cabin Class].[Cabin Class].MEMBERS ON ROWS
  FROM [Flight Journey Db];
 
--- 9.7 Which airlines use stopovers most
+-- 8.7 Which airlines use stopovers most
 WITH MEMBER [Measures].[Stopover Flights] AS
      SUM(EXCEPT([Transit Airport].[Ariport].[Ariport].MEMBERS,
                 {[Transit Airport].[Ariport].UNKNOWNMEMBER}),

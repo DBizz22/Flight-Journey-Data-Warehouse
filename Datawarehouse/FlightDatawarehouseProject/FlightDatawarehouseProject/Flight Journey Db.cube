@@ -1,4 +1,4 @@
-﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="6e23e10d-125b-456d-8a17-701d8af9adba" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="d26a367c-e87b-4e31-9b5e-0c4cbc256f16" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
   <ID>Flight Journey Db</ID>
   <Name>Flight Journey Db</Name>
   <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
@@ -8,9 +8,9 @@
       <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
       <Value>
         <dds xmlns="">
-          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="42" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-16571" scrolltop="-2043" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="58" x="25912" y="15169" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="42" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-16571" scrolltop="-1389" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="58" x="9763" y="13441" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="1" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
             <font>
-              <ddsxmlobjectstreamwrapper binary="01000000900180380100065461686f6d61" />
+              <ddsxmlobjectstreamwrapper binary="0100000090019e330100065461686f6d61" />
             </font>
             <mouseicon>
               <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
@@ -357,7 +357,7 @@
     </Annotation>
     <Annotation>
       <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
-      <Value>-2043</Value>
+      <Value>-1389</Value>
     </Annotation>
     <Annotation>
       <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
@@ -375,184 +375,190 @@
   <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
   <State>Unprocessed</State>
   <Dimensions>
-    <Dimension dwd:design-time-name="68c164bf-c489-42b2-b7e7-69d7fabee5dc">
+    <Dimension dwd:design-time-name="8baf2fff-77ad-432f-aa52-7c4381a16f63">
       <ID>Departure Date</ID>
       <Name>Departure Date</Name>
       <DimensionID>Dim Date</DimensionID>
       <Attributes>
-        <Attribute dwd:design-time-name="218b206b-e3d2-4842-8e96-256085dea564">
+        <Attribute dwd:design-time-name="6fd4c104-ec4f-41af-bee8-aef7b8536c70">
           <AttributeID>Date Range ID</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="964a069c-5bee-4eff-8fd7-d3590ee36832">
+        <Attribute dwd:design-time-name="440442e3-b5af-4485-8e90-d870ebd891ff">
           <AttributeID>Year</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="77ffe7b1-a00e-401d-bfaa-0b0bee50bdd6">
+        <Attribute dwd:design-time-name="291bb1da-d529-47c2-87b9-fd59a0f6850d">
           <AttributeID>Month</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="93d1614b-d006-4c5d-9d10-8e9cfa9a6b8e">
+        <Attribute dwd:design-time-name="d6db3958-f759-4916-94d9-53a5d0984efb">
           <AttributeID>Date</AttributeID>
         </Attribute>
       </Attributes>
       <Hierarchies>
-        <Hierarchy dwd:design-time-name="07034623-6776-45eb-b30a-7d93351c8cbe">
+        <Hierarchy dwd:design-time-name="9e461749-1fa5-4b1e-944d-d1387ec0bc6b">
           <HierarchyID>Hierarchy</HierarchyID>
         </Hierarchy>
       </Hierarchies>
     </Dimension>
-    <Dimension dwd:design-time-name="89fa192a-6954-42a6-b637-98147a696c11">
+    <Dimension dwd:design-time-name="c149c55f-271b-40c1-8e55-9fad75ed1a01">
       <ID>Landing Airport</ID>
       <Name>Landing Airport</Name>
       <DimensionID>Dim Airport</DimensionID>
       <Attributes>
-        <Attribute dwd:design-time-name="2e252480-eaef-4e53-8de5-505ca5d09f08">
+        <Attribute dwd:design-time-name="77f0d699-d67e-4c86-8190-4cae84410379">
           <AttributeID>Airport ID</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="2c108d32-a9ef-413b-8262-9db3bd984b96">
+        <Attribute dwd:design-time-name="cd6e80fb-8190-4640-94d1-8e465382b5b7">
           <AttributeID>City</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="dc672734-1f0f-4ca6-8b5d-cc0b446e9746">
+        <Attribute dwd:design-time-name="73298346-3afc-4cb2-8dc4-2d850808668e">
           <AttributeID>Ariport</AttributeID>
         </Attribute>
       </Attributes>
       <Hierarchies>
-        <Hierarchy dwd:design-time-name="800b5776-7960-4330-843c-05c018e7ac3e">
+        <Hierarchy dwd:design-time-name="2bfdb005-2d74-4b78-94fb-b8b55a2e9f8b">
           <HierarchyID>Hierarchy</HierarchyID>
         </Hierarchy>
       </Hierarchies>
     </Dimension>
-    <Dimension dwd:design-time-name="2404be6d-18a8-488a-b771-2066ee0e4fe8">
+    <Dimension dwd:design-time-name="daae2265-c8ef-460c-9621-6401b3c16522">
       <ID>Dim Plane</ID>
       <Name>Dim Plane</Name>
       <DimensionID>Dim Plane</DimensionID>
       <Attributes>
-        <Attribute dwd:design-time-name="c5450bf7-18ea-4336-8884-75c1d0ace6eb">
+        <Attribute dwd:design-time-name="4fa07821-0788-49bf-8001-93ec77999782">
           <AttributeID>Plane ID</AttributeID>
         </Attribute>
       </Attributes>
     </Dimension>
-    <Dimension dwd:design-time-name="9f7aa57e-161f-42eb-b528-cd109fbac5b0">
+    <Dimension dwd:design-time-name="15ae5038-69e9-4ecc-aa11-f64dadcea7b2">
       <ID>Dim Passenger</ID>
       <Name>Dim Passenger</Name>
       <DimensionID>Dim Passenger</DimensionID>
       <Attributes>
-        <Attribute dwd:design-time-name="4b17c684-fc94-45cf-babd-63f81193eaa0">
+        <Attribute dwd:design-time-name="7d21becb-5903-4252-a311-4ab83c48d551">
           <AttributeID>Passenger ID</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="dcd2d473-15fe-44f2-91b1-13ccf5908ff1">
+          <AttributeID>Passenger Name</AttributeID>
         </Attribute>
       </Attributes>
     </Dimension>
-    <Dimension dwd:design-time-name="cb8804c5-8ee5-4a26-87bf-388d514d3d08">
+    <Dimension dwd:design-time-name="20bb972d-b1e7-43c9-b447-21e75a733c3c">
       <ID>Dim Ticket</ID>
       <Name>Dim Ticket</Name>
       <DimensionID>Dim Ticket</DimensionID>
       <Attributes>
-        <Attribute dwd:design-time-name="777d1755-1738-46c3-9b6d-f43affd97651">
+        <Attribute dwd:design-time-name="7df9a81f-3a65-4805-900f-de078cf97b58">
           <AttributeID>Ticket ID</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="1b5138e7-2b08-4dc3-b05d-a6d16c42ce68">
+        <Attribute dwd:design-time-name="6dec2c4e-23ba-4b55-a62c-a0b64d6d55e6">
           <AttributeID>Airlines ID</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="8dc83caf-8a82-44eb-a337-c29ecdaa2a60">
+        <Attribute dwd:design-time-name="c6118df7-7729-4d25-9197-1bbade2996c2">
           <AttributeID>Airlines</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="cf2f2417-b757-49c5-adc1-0c46ea736076">
+        <Attribute dwd:design-time-name="6bb30da9-84ee-425f-b9ee-6e7178e5eca2">
           <AttributeID>Flight No</AttributeID>
         </Attribute>
       </Attributes>
       <Hierarchies>
-        <Hierarchy dwd:design-time-name="a81a7fc5-6e7f-4d05-ae7c-3435c48cde4a">
+        <Hierarchy dwd:design-time-name="2a102f45-0974-4b63-a783-22b8a3a260d2">
           <HierarchyID>Hierarchy</HierarchyID>
         </Hierarchy>
       </Hierarchies>
     </Dimension>
-    <Dimension dwd:design-time-name="a386898f-0d93-42ed-8ce6-a5a37f3d00d9">
+    <Dimension dwd:design-time-name="c559fcdc-68d5-4086-9a41-d2d6a146da05">
       <ID>Transit Airport</ID>
       <Name>Transit Airport</Name>
       <DimensionID>Dim Airport</DimensionID>
       <Attributes>
-        <Attribute dwd:design-time-name="ec5223b3-c424-4aa0-926f-a850384283f8">
+        <Attribute dwd:design-time-name="8e905de9-4699-47f2-88c6-f1a5f22927c8">
           <AttributeID>Airport ID</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="6b266d8d-9487-4c96-a76d-9e5744c35f84">
+        <Attribute dwd:design-time-name="48dc42e2-e77d-4026-8577-a9fbc127fe2a">
           <AttributeID>City</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="3dc61a9e-a810-47d3-aebd-8b1a97708728">
+        <Attribute dwd:design-time-name="c6f7ab60-a3b9-47b6-a4f9-70a5edf91ef7">
           <AttributeID>Ariport</AttributeID>
         </Attribute>
       </Attributes>
       <Hierarchies>
-        <Hierarchy dwd:design-time-name="eabb1ccc-7be8-47c7-8426-3e70d2273962">
+        <Hierarchy dwd:design-time-name="ce3d3170-f50f-4a08-8234-bfc7af3df1bf">
           <HierarchyID>Hierarchy</HierarchyID>
         </Hierarchy>
       </Hierarchies>
     </Dimension>
-    <Dimension dwd:design-time-name="67d27bf3-6f1e-4c4f-9cf6-5f90764d7ecc">
+    <Dimension dwd:design-time-name="88b17787-81fb-4185-9245-3a57d6046fdf">
       <ID>Departure Airport</ID>
       <Name>Departure Airport</Name>
       <DimensionID>Dim Airport</DimensionID>
       <Attributes>
-        <Attribute dwd:design-time-name="f5a43feb-1111-41f7-9265-0be794d0c3f5">
+        <Attribute dwd:design-time-name="9138208d-97f1-4571-9e5b-38fa8194533f">
           <AttributeID>Airport ID</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="f3fae54b-89c5-42d0-b9e8-c1b7a096948a">
+        <Attribute dwd:design-time-name="45b1c817-f6a4-42ee-88c9-8989e4fc21c7">
           <AttributeID>City</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="4cace35f-3db2-479d-97b4-fd449572fe68">
+        <Attribute dwd:design-time-name="a68e928f-fa13-496e-a6bf-cf77bd0c9f4c">
           <AttributeID>Ariport</AttributeID>
         </Attribute>
       </Attributes>
       <Hierarchies>
-        <Hierarchy dwd:design-time-name="e6373e47-7579-45d2-820f-f1c03b59e2b3">
+        <Hierarchy dwd:design-time-name="1c3aacc6-fe7b-4df5-bc33-f2aa7e3c36be">
           <HierarchyID>Hierarchy</HierarchyID>
         </Hierarchy>
       </Hierarchies>
     </Dimension>
-    <Dimension dwd:design-time-name="f93563b4-422e-4cb1-9b01-4adcd73e2ffb">
+    <Dimension dwd:design-time-name="16782e5a-11e6-4864-8a19-8c87f012ead4">
       <ID>Arrival Date</ID>
       <Name>Arrival Date</Name>
       <DimensionID>Dim Date</DimensionID>
       <Attributes>
-        <Attribute dwd:design-time-name="639a149a-9d7d-4b91-a203-9abbf300d59a">
+        <Attribute dwd:design-time-name="9c3f9f89-6fa7-4911-bc11-c4080fa83cd1">
           <AttributeID>Date Range ID</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="218bbfe5-52ca-4d1c-a610-d15cf77cee6f">
+        <Attribute dwd:design-time-name="c0e8e2c8-05dc-4514-a783-2a601fc921f7">
           <AttributeID>Year</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="dafb6063-5a31-4e8f-bef0-001169c31745">
+        <Attribute dwd:design-time-name="906c1782-14eb-4884-ab1c-1e6fd63c6aad">
           <AttributeID>Month</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="92decf5b-a964-4ff9-a6b0-4da156958b7d">
+        <Attribute dwd:design-time-name="74165314-1ede-4e92-83a1-51429d917b79">
           <AttributeID>Date</AttributeID>
         </Attribute>
       </Attributes>
       <Hierarchies>
-        <Hierarchy dwd:design-time-name="18f302e1-440d-4c2b-8c13-f730d903fe24">
+        <Hierarchy dwd:design-time-name="d090ec17-720d-4737-850c-083bbb4f58ba">
           <HierarchyID>Hierarchy</HierarchyID>
         </Hierarchy>
       </Hierarchies>
     </Dimension>
-    <Dimension dwd:design-time-name="6000c45c-8530-405e-99ed-386eed1fa237">
+    <Dimension dwd:design-time-name="9b8545a1-8d05-4c2a-97fb-44a9c3c914cb">
       <ID>Dim Cabin</ID>
       <Name>Dim Cabin</Name>
       <DimensionID>Dim Cabin</DimensionID>
       <Attributes>
-        <Attribute dwd:design-time-name="dc1092c5-e917-4031-8096-135df93b3809">
+        <Attribute dwd:design-time-name="326ff985-850e-453e-97af-89317304b93d">
           <AttributeID>Cabin ID</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="895e1c87-3f31-4aa1-88b1-8ce810fa4af0">
+          <AttributeID>Cabin Class</AttributeID>
         </Attribute>
       </Attributes>
     </Dimension>
-    <Dimension dwd:design-time-name="8a684b70-b0ab-437a-bffb-90a8262d74ee">
+    <Dimension dwd:design-time-name="a6734826-699b-46ca-b455-dadff9480935">
       <ID>Dim Price Range</ID>
       <Name>Dim Price Range</Name>
       <DimensionID>Dim Price Range</DimensionID>
       <Attributes>
-        <Attribute dwd:design-time-name="9b36050f-be24-4022-923d-8a4f7c3c68bf">
+        <Attribute dwd:design-time-name="eda7500b-4b15-4478-8887-4daca4f6b386">
           <AttributeID>Price Range ID</AttributeID>
         </Attribute>
       </Attributes>
     </Dimension>
   </Dimensions>
   <MeasureGroups>
-    <MeasureGroup dwd:design-time-name="30d55c5d-cedb-4cab-bb80-be37671f1285">
+    <MeasureGroup dwd:design-time-name="a20d35a2-0c91-46c8-8846-5cc2036739cc">
       <ID>Fact Flight</ID>
       <Name>Fact Flight</Name>
       <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
@@ -560,47 +566,47 @@
       <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
       <State>Unprocessed</State>
       <Measures>
-        <Measure dwd:design-time-name="6247207c-d5d3-4d05-9015-1dd2609038e1">
+        <Measure dwd:design-time-name="3cd7dd46-d71a-434d-908e-a2bb9fd8340d">
           <ID>Mileage</ID>
           <Name>Mileage</Name>
-          <Source dwd:design-time-name="f843dcc4-96cc-4236-b47b-ab87ff4c239e">
+          <Source dwd:design-time-name="07d93893-b6e8-4680-bde7-d5e99f9f4ba7">
             <DataType>Double</DataType>
-            <Source xsi:type="ColumnBinding" dwd:design-time-name="9053e183-ee2c-44f8-b77b-e47c4b409991">
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="085b428d-462a-4464-8a39-7aaafe226c98">
               <TableID>dbo_Fact_Flight</TableID>
               <ColumnID>mileage</ColumnID>
             </Source>
           </Source>
         </Measure>
-        <Measure dwd:design-time-name="32be8e1a-2745-4baf-ab27-d85f5fef5ea4">
+        <Measure dwd:design-time-name="ce92ef9e-0834-4d47-9c75-da5923abc781">
           <ID>Price</ID>
           <Name>Price</Name>
-          <Source dwd:design-time-name="22112752-144d-4655-af4d-0ac148b81912">
+          <Source dwd:design-time-name="697cb919-bab5-4ee6-be7c-a13c457e7a3d">
             <DataType>Double</DataType>
-            <Source xsi:type="ColumnBinding" dwd:design-time-name="6b05c206-0b4f-4918-a539-060bd461ae48">
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="853db109-1dcb-4e29-92c7-62810391a921">
               <TableID>dbo_Fact_Flight</TableID>
               <ColumnID>Price</ColumnID>
             </Source>
           </Source>
         </Measure>
-        <Measure dwd:design-time-name="a73762e4-2351-486e-983f-f3c813824462">
+        <Measure dwd:design-time-name="0f7e935c-715b-44e2-9885-92e4a1c2abdd">
           <ID>Rate</ID>
           <Name>Rate</Name>
-          <Source dwd:design-time-name="8c834d49-a769-4d37-948a-d7d34cdcf548">
+          <Source dwd:design-time-name="f2e2525e-5ede-4aec-98b0-b3ac0eb0ce4e">
             <DataType>Double</DataType>
-            <Source xsi:type="ColumnBinding" dwd:design-time-name="a650ade0-5feb-4092-97fd-f822bbcd3603">
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="679d0d79-4793-4838-b17c-30d01ba316d5">
               <TableID>dbo_Fact_Flight</TableID>
               <ColumnID>Rate</ColumnID>
             </Source>
           </Source>
         </Measure>
-        <Measure dwd:design-time-name="2fc339f0-fb59-407b-a849-0c5ac20208ca">
+        <Measure dwd:design-time-name="b16a7bb4-3a2a-4fb4-acf7-7a6865f2f7fc">
           <ID>Fact Flight Count</ID>
           <Name>Fact Flight Count</Name>
           <AggregateFunction>Count</AggregateFunction>
-          <Source dwd:design-time-name="98d21467-d120-40b3-962a-b672073fcc07">
+          <Source dwd:design-time-name="8eeb119e-3d88-434d-8ec2-be7fe6ecee9f">
             <DataType>Integer</DataType>
             <DataSize>4</DataSize>
-            <Source xsi:type="RowBinding" dwd:design-time-name="d0ea88a7-7f7c-4ce1-979a-423cf42a1a39">
+            <Source xsi:type="RowBinding" dwd:design-time-name="876a5770-13f8-49bf-b905-ae45f05f10d9">
               <TableID>dbo_Fact_Flight</TableID>
             </Source>
           </Source>
@@ -609,15 +615,15 @@
       <StorageMode>Molap</StorageMode>
       <ProcessingMode>Regular</ProcessingMode>
       <Dimensions>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="e9baadb8-3d6e-4d5c-bb9d-ffee667ba0f6">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="3e5bfc50-1181-4bdd-a32d-b7543d3a91ee">
           <CubeDimensionID>Departure Date</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="fa976937-ea56-4dfa-a94c-934030e1e1a8">
+            <Attribute dwd:design-time-name="83db9935-5275-44e5-b29e-ef16e3947df5">
               <AttributeID>Date Range ID</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="c449fa4a-f872-49ad-8cc6-ca3a766f7460">
+                <KeyColumn dwd:design-time-name="c2a49e12-fbfd-4164-99a5-72d0b7348804">
                   <DataType>Integer</DataType>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="28844f27-089f-4203-b097-5e8271781349">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="5f526f3e-11cb-4428-8708-0ab405ba6a6e">
                     <TableID>dbo_Fact_Flight</TableID>
                     <ColumnID>DepartureDateID</ColumnID>
                   </Source>
@@ -627,15 +633,15 @@
             </Attribute>
           </Attributes>
         </Dimension>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="866c081a-4b0a-4554-bd42-70233918eb55">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="7d8cc5cf-a4ad-46c1-af57-8ae99123a54e">
           <CubeDimensionID>Landing Airport</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="f05860f3-4f66-452d-964d-b3978e2063bb">
+            <Attribute dwd:design-time-name="22da0ebb-65a5-4831-b0dd-e78ab13d4e61">
               <AttributeID>Airport ID</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="24be8e39-393c-40f5-9db1-7e7df89a3699">
+                <KeyColumn dwd:design-time-name="ee2f03a7-4619-4d97-afa9-023ff3c886ba">
                   <DataType>Integer</DataType>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="c3a2f477-aa39-4a0c-ab19-e10675f4cde6">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="fa38d88a-b632-431c-83b1-ca1b2dd7a41d">
                     <TableID>dbo_Fact_Flight</TableID>
                     <ColumnID>Landing_airportID</ColumnID>
                   </Source>
@@ -645,15 +651,15 @@
             </Attribute>
           </Attributes>
         </Dimension>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="21271ed7-c0fb-411f-9ccf-64db7ecea752">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="c3427b3a-d2f9-45f7-8020-a8c16b45870d">
           <CubeDimensionID>Dim Plane</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="f3320267-25bc-4c63-ac2f-af87d2992366">
+            <Attribute dwd:design-time-name="ad47d8d9-d7cc-434e-a73c-3857f6f30e41">
               <AttributeID>Plane ID</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="73b8ca8b-2938-4f3c-a38e-a7609bad05fe">
+                <KeyColumn dwd:design-time-name="2793beb6-4332-49be-88f4-7abf062925c3">
                   <DataType>Integer</DataType>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="5df24771-6ba2-4aa3-b95c-18477fa2f82d">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="e596e14f-e1bb-431c-b3b5-8a528e54097c">
                     <TableID>dbo_Fact_Flight</TableID>
                     <ColumnID>PlaneID</ColumnID>
                   </Source>
@@ -663,15 +669,15 @@
             </Attribute>
           </Attributes>
         </Dimension>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="6fb8b268-54f7-42e9-bf27-09a629d53ccf">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="fed4ff4b-4b14-4c80-b2d5-b10d1b91fdc6">
           <CubeDimensionID>Dim Passenger</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="8dbd533e-7395-4687-99a9-76862e4966c4">
+            <Attribute dwd:design-time-name="8224dc4e-232b-49e2-b5d1-a0cbf923a6ef">
               <AttributeID>Passenger ID</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="6563cce6-63fd-45fd-ab21-9cfb01f8f7af">
+                <KeyColumn dwd:design-time-name="943e6cc4-3532-483c-9afb-169d35f94969">
                   <DataType>Integer</DataType>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="bb4add6e-52d3-40f9-a1a6-2c2ee2a196e8">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="851afd76-b212-492c-942c-f5e3d8e7435e">
                     <TableID>dbo_Fact_Flight</TableID>
                     <ColumnID>PassengerID</ColumnID>
                   </Source>
@@ -681,15 +687,15 @@
             </Attribute>
           </Attributes>
         </Dimension>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="9758583d-1017-4785-a0f3-64f9287239b6">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="11649d9d-20d7-4535-91a8-60ff23a0b884">
           <CubeDimensionID>Dim Ticket</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="1c784e9f-2fb3-47b2-9ea5-cbe928dc9736">
+            <Attribute dwd:design-time-name="4f97f4f0-cc47-41da-9734-e25af5a84c24">
               <AttributeID>Ticket ID</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="511fc52b-7318-4161-80e3-f4c2b5826434">
+                <KeyColumn dwd:design-time-name="2e7f6490-29b2-4252-af85-c9de825708bb">
                   <DataType>Integer</DataType>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="e3181b37-038d-4f70-9deb-f8c3bd8e1cbd">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="8ccc5354-72b5-4a69-9796-5c20f8d18d84">
                     <TableID>dbo_Fact_Flight</TableID>
                     <ColumnID>TicketID</ColumnID>
                   </Source>
@@ -699,16 +705,16 @@
             </Attribute>
           </Attributes>
         </Dimension>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="e75fc650-1aad-4ca7-acf6-2a53702bace1">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="d4e78679-f41e-4034-8ce7-f35c12851436">
           <CubeDimensionID>Transit Airport</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="a1cb18d5-8ca9-41e5-8ccc-e132523d04fe">
+            <Attribute dwd:design-time-name="b376ea26-f735-43dd-b269-6dbd16f6b1e5">
               <AttributeID>Airport ID</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="6d819c96-8dc4-4430-b22f-afce4b4c9cc4">
+                <KeyColumn dwd:design-time-name="c81ff637-64f5-4e3c-a396-a5480e7e1cc9">
                   <DataType>Integer</DataType>
                   <NullProcessing>UnknownMember</NullProcessing>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="2b7861e5-674c-4135-85ca-06db569299ef">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="f94e0ac0-d5d6-4f77-bb2b-a36763f4f648">
                     <TableID>dbo_Fact_Flight</TableID>
                     <ColumnID>Transit_airportID</ColumnID>
                   </Source>
@@ -718,15 +724,15 @@
             </Attribute>
           </Attributes>
         </Dimension>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="798b0cfd-711c-47b6-a9f8-d9dabbb4d0c1">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="99ee8bc7-677b-45be-ba18-df036412337d">
           <CubeDimensionID>Departure Airport</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="0b8378c7-4d8a-4c55-9516-ddb2e1b5554f">
+            <Attribute dwd:design-time-name="0ce23bec-3c56-4e36-8d15-b7acf49ba12a">
               <AttributeID>Airport ID</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="8bf47502-9446-454e-870b-d2cd9d8f2d09">
+                <KeyColumn dwd:design-time-name="2cb25abd-bf16-493e-9043-be3f8600ae9a">
                   <DataType>Integer</DataType>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="31e5aaa1-b3f5-4dae-94b0-dc28ca51818f">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="9499d298-00ee-4791-b1c5-5a4db5b0a223">
                     <TableID>dbo_Fact_Flight</TableID>
                     <ColumnID>Departure_airportID</ColumnID>
                   </Source>
@@ -736,15 +742,15 @@
             </Attribute>
           </Attributes>
         </Dimension>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="f93df4ff-bc93-43f0-930b-5ba99c7ff372">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="b560d1c2-6d60-460a-a3c6-84da3d726cfd">
           <CubeDimensionID>Arrival Date</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="7e5652f1-b146-433d-8c20-85a5890920d7">
+            <Attribute dwd:design-time-name="9715cb88-502a-49c0-9eda-1243da00a8b3">
               <AttributeID>Date Range ID</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="d693238c-de73-4baf-926c-14a635c1241e">
+                <KeyColumn dwd:design-time-name="71829f96-0dcd-4206-8574-12710497cdd4">
                   <DataType>Integer</DataType>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="67d688d1-d5de-40cf-8755-325d8a795107">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="78803163-f92c-4591-b497-962687865fe7">
                     <TableID>dbo_Fact_Flight</TableID>
                     <ColumnID>ArrivalDateID</ColumnID>
                   </Source>
@@ -754,15 +760,15 @@
             </Attribute>
           </Attributes>
         </Dimension>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="2862a65a-a89b-48cb-ae05-016237857f65">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="d10c5b2b-f635-411f-9263-11afa61a4fb5">
           <CubeDimensionID>Dim Cabin</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="b7904450-1fea-4f8d-9d0c-53d9395061fd">
+            <Attribute dwd:design-time-name="28366ba1-c6bf-4e36-b80b-1e750d9d722a">
               <AttributeID>Cabin ID</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="e69c44c6-8cf9-43d8-b68b-62bc09985a86">
+                <KeyColumn dwd:design-time-name="ef28116a-c1c5-42e1-83ce-0f3483618adf">
                   <DataType>Integer</DataType>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="7425bbdd-7a8e-48d6-8cc1-ae3219ebee39">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="8a341396-d057-40c8-8603-9d5e4504a0ca">
                     <TableID>dbo_Fact_Flight</TableID>
                     <ColumnID>CabinID</ColumnID>
                   </Source>
@@ -772,15 +778,15 @@
             </Attribute>
           </Attributes>
         </Dimension>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="a2700d46-45f1-4f5d-b4f1-ac70377c1782">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="7f03f570-ed10-4303-908d-1c5835230a87">
           <CubeDimensionID>Dim Price Range</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="f294eee7-1fd3-4bee-a7ff-1e316f5d51bc">
+            <Attribute dwd:design-time-name="2b72e669-eea9-4b86-90f4-d101f3e87f3e">
               <AttributeID>Price Range ID</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="6043627b-9c50-4048-99d6-f9f29feabd93">
+                <KeyColumn dwd:design-time-name="eaa34e1f-df4b-4303-bd20-29596f83b792">
                   <DataType>Integer</DataType>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="1c6d76ee-e3c0-478a-82cd-93f8e819a636">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="9f70ae05-4a73-40cf-b2e1-f9530f2d7fd6">
                     <TableID>dbo_Fact_Flight</TableID>
                     <ColumnID>PriceRangeID</ColumnID>
                   </Source>
@@ -791,10 +797,9 @@
           </Attributes>
         </Dimension>
       </Dimensions>
-      <Partitions />
     </MeasureGroup>
   </MeasureGroups>
-  <Source dwd:design-time-name="63bd930c-9611-499e-afdd-fcfbc02b24ca">
+  <Source dwd:design-time-name="936863d6-d7d8-403c-a12a-08a434515dcf">
     <DataSourceViewID>Flight Journey Db</DataSourceViewID>
   </Source>
 </Cube>

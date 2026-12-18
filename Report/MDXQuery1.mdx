@@ -1,0 +1,7 @@
+-- Drill down from departure cities to their airports
+SELECT
+  { [Measures].[Fact Flight Count], [Measures].[Price] } ON COLUMNS,
+  NON EMPTY DRILLDOWNLEVEL(
+    [Departure Airport].[City-Airport].[City].MEMBERS
+  ) ON ROWS
+FROM [Flight Journey Db];
